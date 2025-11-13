@@ -1,0 +1,33 @@
+# Simple example configuration for quick testing
+
+# Market parameters
+min_price: 1
+max_price: 100
+budget_constraint: true
+
+# Simulation parameters
+num_periods: 100
+max_rounds_per_period: 50
+
+# Simple buyer configuration
+buyers:
+  - value: 90
+    count: 2
+  - value: 70
+    count: 2
+  - value: 50
+    count: 2
+
+# Simple seller configuration
+sellers:
+  - cost: 10
+    count: 2
+  - cost: 30
+    count: 2
+  - cost: 50
+    count: 2
+
+# Output configuration
+output_file: 'results_simple.png'
+show_plots: false
+verbose: true

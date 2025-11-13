@@ -1,0 +1,61 @@
+# Example configuration for Zero Intelligence with Constraints (ZI-C)
+# Based on Gode & Sunder (1993) experimental design
+
+# Market parameters
+min_price: 1
+max_price: 200
+budget_constraint: true  # ZI-C: traders respect budget constraints
+
+# Simulation parameters
+num_periods: 500
+max_rounds_per_period: 100
+
+# Buyer configuration
+# Each buyer has a value (maximum willingness to pay)
+# Multiple buyers can have the same value using 'count'
+buyers:
+  - value: 190
+    count: 1
+  - value: 180
+    count: 1
+  - value: 170
+    count: 1
+  - value: 160
+    count: 1
+  - value: 150
+    count: 1
+  - value: 140
+    count: 1
+  - value: 130
+    count: 1
+  - value: 120
+    count: 1
+  - value: 110
+    count: 1
+
+# Seller configuration
+# Each seller has a cost (minimum price they'll accept)
+sellers:
+  - cost: 20
+    count: 1
+  - cost: 30
+    count: 1
+  - cost: 40
+    count: 1
+  - cost: 50
+    count: 1
+  - cost: 60
+    count: 1
+  - cost: 70
+    count: 1
+  - cost: 80
+    count: 1
+  - cost: 90
+    count: 1
+  - cost: 100
+    count: 1
+
+# Output configuration
+output_file: 'results_zic.png'
+show_plots: false
+verbose: true
