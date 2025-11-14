@@ -38,9 +38,9 @@ for use in WACC calculations and valuation models.
 
 RECOMMENDED UNLEVERED BETA FOR ENGIE:
 
-    β_u = 0.7090
+    β_u = 0.7657
 
-    Confidence Range (IQR): [0.6382 - 0.8211]
+    Confidence Range (IQR): [0.6624 - 1.0084]
 
 This beta reflects the systematic risk of ENGIE's underlying business operations,
 independent of its capital structure.
@@ -51,8 +51,8 @@ independent of its capital structure.
 
 Using the recommended β_u and ENGIE's capital structure:
 
-At Current D/E = 0.656:
-    β_e (re-levered) = 1.0542
+At Current D/E = 0.876:
+    β_e (re-levered) = 1.2635
 
 
 See Table_Relevering for additional scenarios and sensitivity analysis.

@@ -10,19 +10,19 @@ Period: 5 Years
 Methodology: Hamada unlevering with IFRS-16 leases included in net debt
 
 PEER GROUP UNLEVERED BETA (β_u):
-  • Median (winsorized 5%-95%):  0.7090
-  • Mean:                        0.7389
-  • Interquartile Range:         [0.6382, 0.8211]
+  • Median (winsorized 5%-95%):  0.7657
+  • Mean:                        0.8799
+  • Interquartile Range:         [0.6624, 1.0084]
   • Number of Peers:             10
 
-ENGIE OWN β_u (cross-check):     0.6650
+ENGIE OWN β_u (cross-check):     0.5992
 
 ───────────────────────────────────────────────────────────────────────────────
 RECOMMENDED UNLEVERED BETA FOR ENGIE:
 
-    β_u = 0.7090
+    β_u = 0.7657
 
-    Range (IQR): [0.6382, 0.8211]
+    Range (IQR): [0.6624, 1.0084]
 
 ───────────────────────────────────────────────────────────────────────────────
 Basis: Peer median unlevered beta (5Y weekly regression vs STOXX 600, winsorized)
