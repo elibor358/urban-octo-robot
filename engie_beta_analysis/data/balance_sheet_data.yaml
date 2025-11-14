@@ -1,0 +1,191 @@
+# Balance Sheet Data for ENGIE Peer Group Analysis
+# Data as of: 2024-Q4 / FY2024 (Latest available)
+# All monetary values in millions of EUR (or local currency where noted)
+# Source: Company filings, Bloomberg, FactSet
+
+# IMPORTANT: This file contains placeholder/estimated data for demonstration.
+# For actual analysis, replace with current market data from reliable sources.
+
+companies:
+  ENGIE:
+    name: "ENGIE SA"
+    country: "France"
+    currency: "EUR"
+    market_cap_eur: 48000  # Market cap in EUR millions (placeholder)
+    total_debt: 40000  # Total debt including bonds, loans
+    ifrs16_leases: 3500  # IFRS-16 lease liabilities
+    cash: 12000  # Cash and cash equivalents
+    net_debt: 31500  # Total debt + leases - cash
+    minority_interests: 2500  # Non-controlling interests
+    equity_associates: 8000  # Equity-accounted associates
+    tax_rate: 0.258  # French corporate tax rate ~25.8%
+    notes: "Diversified utility, generation + networks + solutions"
+
+  ENEL:
+    name: "Enel SpA"
+    country: "Italy"
+    currency: "EUR"
+    market_cap_eur: 55000
+    total_debt: 60000
+    ifrs16_leases: 2000
+    cash: 10000
+    net_debt: 52000
+    minority_interests: 3000
+    equity_associates: 5000
+    tax_rate: 0.24  # Italy IRES ~24%
+    notes: "Largest EU utility by market cap"
+
+  IBERDROLA:
+    name: "Iberdrola SA"
+    country: "Spain"
+    currency: "EUR"
+    market_cap_eur: 75000
+    total_debt: 50000
+    ifrs16_leases: 1500
+    cash: 8000
+    net_debt: 43500
+    minority_interests: 2000
+    equity_associates: 3000
+    tax_rate: 0.25  # Spain ~25%
+    notes: "Renewable leader, networks"
+
+  RWE:
+    name: "RWE AG"
+    country: "Germany"
+    currency: "EUR"
+    market_cap_eur: 28000
+    total_debt: 30000
+    ifrs16_leases: 2500
+    cash: 5000
+    net_debt: 27500
+    minority_interests: 1000
+    equity_associates: 2000
+    tax_rate: 0.30  # Germany ~30% (corporate + solidarity)
+    notes: "Transitioning from coal to renewables"
+
+  EDP:
+    name: "EDP - Energias de Portugal SA"
+    country: "Portugal"
+    currency: "EUR"
+    market_cap_eur: 20000
+    total_debt: 18000
+    ifrs16_leases: 1000
+    cash: 3000
+    net_debt: 16000
+    minority_interests: 1500
+    equity_associates: 2500
+    tax_rate: 0.21  # Portugal IRC ~21%
+    notes: "Renewable focus, Iberian + Brazil"
+
+  SSE:
+    name: "SSE plc"
+    country: "United Kingdom"
+    currency: "GBP"
+    market_cap_gbp: 18000
+    market_cap_eur: 21000  # Converted at ~1.17 GBP/EUR
+    total_debt: 12000  # GBP
+    ifrs16_leases: 800
+    cash: 2000
+    net_debt: 10800  # GBP
+    net_debt_eur: 12636  # Converted
+    minority_interests: 500
+    equity_associates: 1000
+    tax_rate: 0.25  # UK corporation tax 25%
+    notes: "Networks + renewable generation"
+
+  NATURGY:
+    name: "Naturgy Energy Group SA"
+    country: "Spain"
+    currency: "EUR"
+    market_cap_eur: 15000
+    total_debt: 16000
+    ifrs16_leases: 1200
+    cash: 3500
+    net_debt: 13700
+    minority_interests: 800
+    equity_associates: 1500
+    tax_rate: 0.25  # Spain ~25%
+    notes: "Gas + power, diversified"
+
+  FORTUM:
+    name: "Fortum Oyj"
+    country: "Finland"
+    currency: "EUR"
+    market_cap_eur: 12000
+    total_debt: 15000
+    ifrs16_leases: 500
+    cash: 2500
+    net_debt: 13000
+    minority_interests: 600
+    equity_associates: 800
+    tax_rate: 0.20  # Finland ~20%
+    notes: "Nordic hydro + nuclear, Russian exposure (Uniper)"
+
+  VERBUND:
+    name: "Verbund AG"
+    country: "Austria"
+    currency: "EUR"
+    market_cap_eur: 23000
+    total_debt: 8000
+    ifrs16_leases: 400
+    cash: 2000
+    net_debt: 6400
+    minority_interests: 300
+    equity_associates: 500
+    tax_rate: 0.25  # Austria ~25%
+    notes: "Hydro-focused, clean generation"
+
+  CENTRICA:
+    name: "Centrica plc"
+    country: "United Kingdom"
+    currency: "GBP"
+    market_cap_gbp: 8000
+    market_cap_eur: 9360  # Converted at ~1.17 GBP/EUR
+    total_debt: 6000  # GBP
+    ifrs16_leases: 800
+    cash: 1500
+    net_debt: 5300  # GBP
+    net_debt_eur: 6201  # Converted
+    minority_interests: 200
+    equity_associates: 300
+    tax_rate: 0.25  # UK 25%
+    notes: "Retail energy, British Gas, Spirit Energy sold"
+
+  ORSTED:
+    name: "Ørsted A/S"
+    country: "Denmark"
+    currency: "DKK"
+    market_cap_dkk: 210000
+    market_cap_eur: 28200  # Converted at ~7.45 DKK/EUR
+    total_debt: 180000  # DKK
+    ifrs16_leases: 5000
+    cash: 20000
+    net_debt: 165000  # DKK
+    net_debt_eur: 22148  # Converted
+    minority_interests: 500
+    equity_associates: 1000
+    tax_rate: 0.22  # Denmark ~22%
+    notes: "Offshore wind leader, high growth capex"
+
+# Data sources and notes
+metadata:
+  data_date: "2024-12-31"
+  sources:
+    - "Company annual reports (FY2023/2024)"
+    - "Bloomberg Terminal"
+    - "FactSet"
+    - "Company investor presentations"
+  fx_rates:
+    GBP_EUR: 1.17
+    DKK_EUR: 7.45
+  notes:
+    - "Market caps are approximate as of late 2024"
+    - "Net debt includes IFRS-16 lease liabilities"
+    - "Tax rates are normalized statutory rates, not effective tax rates"
+    - "For actual analysis, update with real-time market data"
+    - "Minority interests and associates noted but not adjusted in primary analysis"
+  treatment:
+    leases: "Included in net debt as per IFRS-16"
+    minorities: "Noted but not adjusted from E or D (standard practice)"
+    associates: "Equity-accounted, not adjusted (earnings already in returns)"
+    cash: "Subtracted from gross debt to compute net debt"

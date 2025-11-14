@@ -1,0 +1,46 @@
+{
+  "data_type": "SYNTHETIC - FOR DEMONSTRATION ONLY",
+  "generation_date": "2025-11-14T17:36:37.481433",
+  "n_periods_5y": 260,
+  "n_periods_2y": 104,
+  "companies": [
+    "ENGIE",
+    "ENEL",
+    "IBERDROLA",
+    "RWE",
+    "EDP",
+    "SSE",
+    "NATURGY",
+    "FORTUM",
+    "VERBUND",
+    "CENTRICA",
+    "ORSTED"
+  ],
+  "true_unlevered_betas": {
+    "ENGIE": 0.7,
+    "ENEL": 0.75,
+    "IBERDROLA": 0.65,
+    "RWE": 0.8,
+    "EDP": 0.72,
+    "SSE": 0.68,
+    "NATURGY": 0.73,
+    "FORTUM": 0.77,
+    "VERBUND": 0.6,
+    "CENTRICA": 0.85,
+    "ORSTED": 0.9
+  },
+  "leverage_factors": {
+    "ENGIE": 1.45,
+    "ENEL": 1.4,
+    "IBERDROLA": 1.35,
+    "RWE": 1.48,
+    "EDP": 1.42,
+    "SSE": 1.38,
+    "NATURGY": 1.4,
+    "FORTUM": 1.46,
+    "VERBUND": 1.28,
+    "CENTRICA": 1.5,
+    "ORSTED": 1.55
+  },
+  "note": "This is synthetic data. For production analysis, use real market data from Bloomberg, FactSet, or Yahoo Finance."
+}

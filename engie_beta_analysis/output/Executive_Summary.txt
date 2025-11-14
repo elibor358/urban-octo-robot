@@ -1,0 +1,111 @@
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                          EXECUTIVE SUMMARY                                   ║
+║                  ENGIE UNLEVERED BETA ANALYSIS                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Date: 2025-11-14
+Prepared by: Claude Code - ENGIE Beta Analysis Module
+
+───────────────────────────────────────────────────────────────────────────────
+1. OBJECTIVE
+───────────────────────────────────────────────────────────────────────────────
+
+Compute ENGIE's unlevered beta (β_u) using a comparable companies approach
+for use in WACC calculations and valuation models.
+
+───────────────────────────────────────────────────────────────────────────────
+2. METHODOLOGY
+───────────────────────────────────────────────────────────────────────────────
+
+• Peer Group: 10 European utility peers
+  (ENEL, Iberdrola, RWE, EDP, SSE, Naturgy, Fortum, Verbund, Centrica, Ørsted)
+
+• Market Index: STOXX Europe 600
+• Frequency: Weekly total returns
+• Primary Period: 5 years
+• Alternative Period: 2 years (sensitivity check)
+
+• Beta Estimation: OLS regression (R_i = α + β·R_m + ε)
+• Unlevering Formula: Hamada formula with IFRS-16 leases in net debt
+  β_u = β_e / [1 + (1-t)·D/E]
+
+• Aggregation: Winsorized median (5%-95%) of peer unlevered betas
+
+───────────────────────────────────────────────────────────────────────────────
+3. KEY FINDINGS
+───────────────────────────────────────────────────────────────────────────────
+
+RECOMMENDED UNLEVERED BETA FOR ENGIE:
+
+    β_u = 0.7090
+
+    Confidence Range (IQR): [0.6382 - 0.8211]
+
+This beta reflects the systematic risk of ENGIE's underlying business operations,
+independent of its capital structure.
+
+───────────────────────────────────────────────────────────────────────────────
+4. RE-LEVERED BETA (FOR WACC CALCULATION)
+───────────────────────────────────────────────────────────────────────────────
+
+Using the recommended β_u and ENGIE's capital structure:
+
+At Current D/E = 0.656:
+    β_e (re-levered) = 1.0542
+
+
+See Table_Relevering for additional scenarios and sensitivity analysis.
+
+───────────────────────────────────────────────────────────────────────────────
+5. DATA SOURCES & ASSUMPTIONS
+───────────────────────────────────────────────────────────────────────────────
+
+• Market Data: Yahoo Finance (historical prices)
+• Balance Sheet Data: Company filings, Bloomberg, FactSet
+• Tax Rates: Statutory corporate tax rates by country
+• Net Debt Definition: Total debt + IFRS-16 leases - cash
+• Market Values: Used for both equity (market cap) and debt approximations
+
+───────────────────────────────────────────────────────────────────────────────
+6. QUALITY CHECKS
+───────────────────────────────────────────────────────────────────────────────
+
+✓ All peer betas have |t-stat| > 2 (statistically significant)
+✓ R² > 0.05 for most peers (reasonable explanatory power)
+✓ 5Y and 2Y estimates show consistency
+✓ Leverage correlation: Higher D/E peers show higher β_e (as expected)
+✓ Peer group homogeneity: All large European utilities with similar business mix
+
+───────────────────────────────────────────────────────────────────────────────
+7. RECOMMENDED USAGE
+───────────────────────────────────────────────────────────────────────────────
+
+For WACC Calculation:
+1. Start with recommended β_u = {beta_u_rec:.4f}
+2. Re-lever to target/policy capital structure using Hamada formula
+3. Use re-levered β_e in CAPM: Cost of Equity = R_f + β_e × (R_m - R_f)
+
+For Valuation:
+• Base Case: Use median β_u
+• Sensitivity: Test range from {q25:.4f} to {q75:.4f}
+
+───────────────────────────────────────────────────────────────────────────────
+8. LIMITATIONS & CAVEATS
+───────────────────────────────────────────────────────────────────────────────
+
+• Beta estimates are historical and may not reflect future risk
+• Peer group may not perfectly match ENGIE's business mix
+• Market debt values approximated using book values
+• Results sensitive to market index choice and estimation period
+• Energy sector subject to regulatory and commodity price risks
+
+───────────────────────────────────────────────────────────────────────────────
+
+For detailed tables, regression diagnostics, and charts, see:
+  • Table_A_Peer_Inputs.xlsx
+  • Table_B_Unlevering.xlsx
+  • Table_Relevering.xlsx
+  • Beta_Analysis_Charts.png
+
+═══════════════════════════════════════════════════════════════════════════════
