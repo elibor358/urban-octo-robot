@@ -1,0 +1,73 @@
+# Configuration file for Commodity Pricing Thesis
+
+# Data Collection Settings
+data:
+  # FRED API key (get free key at https://fred.stlouisfed.org/docs/api/api_key.html)
+  fred_api_key: "YOUR_FRED_API_KEY_HERE"
+
+  # Date ranges
+  start_date: "2000-01-01"
+  end_date: "2024-12-31"
+
+  # FRED series codes
+  fred_series:
+    cocoa_spot: "PCOCOUSDM"  # Global price of Cocoa (monthly)
+    us_candy_cpi: "CUUR0000SEFR02"  # CPI: Candy and Chewing Gum
+    us_chocolate_ppi: "PCU3113531135"  # PPI: Chocolate Manufacturing
+    eu_chocolate_hicp: "CP0118EZ19M086NEST"  # Euro Area chocolate HICP
+    eu27_chocolate_hicp: "CP0118EU272020M086NEST"  # EU27 chocolate HICP
+    usd_eur: "DEXUSEU"  # USD/EUR exchange rate
+    usd_gbp: "DEXUSUK"  # USD/GBP exchange rate
+    brent_oil: "DCOILBRENTEU"  # Brent crude oil
+    us_gdp: "GDP"  # US GDP
+    ea_gdp: "CLVMNACSCAB1GQEA19"  # Euro Area GDP
+
+  # Yahoo Finance tickers
+  yahoo_tickers:
+    cocoa_futures: "CC=F"  # ICE Cocoa Futures
+
+  # CFTC settings
+  cftc:
+    cocoa_code: "073732"  # Cocoa futures contract code
+    report_type: "legacy_fut"  # Legacy futures report
+
+# Analysis Settings
+analysis:
+  # Significance levels
+  alpha: 0.05
+  alpha_stringent: 0.01
+
+  # Lag selection
+  max_lags: 12
+
+  # GARCH model specifications
+  garch:
+    p: 1  # GARCH order
+    q: 1  # ARCH order
+
+  # VAR/VECM settings
+  vecm:
+    max_lags: 12
+    deterministic: "ci"  # constant inside cointegration relation
+
+  # Financialization breakpoint (for subsample analysis)
+  financialization_break: "2008-01-01"
+
+# Visualization Settings
+visualization:
+  style: "seaborn-v0_8-darkgrid"
+  figure_size: [12, 6]
+  dpi: 300
+  format: "png"
+  colors:
+    primary: "#2E86AB"
+    secondary: "#A23B72"
+    tertiary: "#F18F01"
+    quaternary: "#C73E1D"
+
+# Output Settings
+output:
+  figures_dir: "results/figures"
+  tables_dir: "results/tables"
+  latex_format: true
+  save_intermediate: true
