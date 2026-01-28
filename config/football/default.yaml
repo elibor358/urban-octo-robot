@@ -1,0 +1,109 @@
+# Football Match Prediction Configuration
+# Default settings for all models and pipeline
+
+# Data settings
+data:
+  # Expected CSV columns (will auto-detect variations)
+  required_columns:
+    - date
+    - home_team
+    - away_team
+    - home_goals
+    - away_goals
+
+  # Optional columns
+  optional_columns:
+    - league
+    - season
+    - home_odds
+    - draw_odds
+    - away_odds
+    - home_xg
+    - away_xg
+
+  # Date format (auto-detected, but can specify)
+  date_format: "%Y-%m-%d"
+
+# Model configurations
+models:
+  poisson:
+    # Maximum goals to consider in score matrix
+    max_goals: 8
+    # L2 regularization strength
+    regularization: 0.001
+
+  dixon_coles:
+    # Maximum goals to consider
+    max_goals: 8
+    # Time decay parameter (higher = faster decay)
+    # xi=0.0018 gives ~50% weight to matches 1 year ago
+    xi: 0.0018
+    # L2 regularization
+    regularization: 0.001
+
+  elo_logit:
+    # Initial Elo rating for new teams
+    initial_elo: 1500.0
+    # K-factor for Elo updates
+    k_factor: 20.0
+    # Home advantage in Elo points
+    home_advantage: 100.0
+    # Learning rate for logistic regression
+    learning_rate: 0.01
+    # L2 regularization
+    regularization: 0.001
+
+  ml_ensemble:
+    # Number of boosting iterations
+    n_estimators: 100
+    # Learning rate for gradient boosting
+    learning_rate: 0.1
+    # Maximum tree depth
+    max_depth: 5
+    # Calibration method ('isotonic' or 'sigmoid')
+    calibration_method: isotonic
+    # Whether to include statistical model predictions as features
+    use_statistical_models: true
+    # Ensemble weights (will be normalized)
+    ensemble_weights:
+      gradient_boosting: 0.35
+      logistic: 0.15
+      poisson: 0.15
+      dixon_coles: 0.20
+      elo: 0.15
+
+# Feature engineering settings
+features:
+  # Rolling window for form calculation (number of matches)
+  form_window: 5
+  # Head-to-head matches to consider
+  h2h_window: 10
+
+# Evaluation settings
+evaluation:
+  # Minimum matches required for training
+  min_train_matches: 100
+  # Test window size in days (for backtesting)
+  test_window_days: 30
+  # Number of cross-validation folds
+  n_folds: 5
+
+# Calibration settings
+calibration:
+  # Method: 'isotonic', 'platt', or 'temperature'
+  method: isotonic
+  # Number of bins for calibration curves
+  n_bins: 10
+
+# Output settings
+output:
+  # Output directory
+  directory: results
+  # Export formats
+  csv: true
+  json: true
+  # Generate plots
+  plots: true
+
+# Random seed for reproducibility
+random_seed: 42

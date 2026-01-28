@@ -1,3 +1,8 @@
+# Core dependencies
 numpy>=1.21.0
 matplotlib>=3.4.0
 pyyaml>=5.4.0
+
+# Football prediction dependencies
+scipy>=1.7.0
+scikit-learn>=1.0.0

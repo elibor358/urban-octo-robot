@@ -37,6 +37,10 @@ env/
 *.pdf
 results/
 
+# Generated data
+data/synthetic_matches.csv
+*.pkl
+
 # OS
 .DS_Store
 Thumbs.db
